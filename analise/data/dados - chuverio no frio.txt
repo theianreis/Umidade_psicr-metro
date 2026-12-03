@@ -1,0 +1,101 @@
+ *  Executing task: C:\Users\ianre\.platformio\penv\Scripts\platformio.exe device monitor 
+
+--- Terminal on COM4 | 9600 8-N-1
+--- Available filters and text transformations: debug, default, direct, hexlify, log2file, nocontrol, printable, send_on_enter, time
+--- More details at https://bit.ly/pio-monitor-filters
+--- Quit: Ctrl+C | Menu: Ctrl+T | Help: Ctrl+T followed by Ctrl+H
+o Seco: 32.80 °C | Umidade Relativa: 76.80 %
+Tempo: 12.750 min | Temperatura de Bulbo Seco: 32.70 °C | Umidamperatura de Bulbo Seco: 32.80 °C | Umidade Relativa: 76.80 %
+Tempo: 12.750 min | Temperatura de Bulbo Seco: 32.70 °C | UmidaIniciando ensaio experimental...
+Tempo: 0.000 min | Temperatura de Bulbo Seco: 32.80 °C | Umidade Relativa: 76.90 %
+Tempo: 0.083 min | Temperatura de Bulbo Seco: 32.80 °C | Umidade Relativa: 77.30 %
+Tempo: 0.167 min | Temperatura de Bulbo Seco: 32.70 °C | Umidade Relativa: 76.10 %
+Tempo: 0.250 min | Temperatura de Bulbo Seco: 32.70 °C | Umidade Relativa: 75.40 %
+Erro na leitura do DHT22!
+Tempo: 0.417 min | Temperatura de Bulbo Seco: 32.70 °C | Umidade Relativa: 76.00 %
+Tempo: 0.500 min | Temperatura de Bulbo Seco: 32.70 °C | Umidade Relativa: 76.30 %
+Tempo: 0.583 min | Temperatura de Bulbo Seco: 32.70 °C | Umidade Relativa: 76.70 %
+Tempo: 0.667 min | Temperatura de Bulbo Seco: 32.70 °C | Umidade Relativa: 77.30 %
+Tempo: 0.750 min | Temperatura de Bulbo Seco: 32.70 °C | Umidade Relativa: 77.80 %
+Erro na leitura do DHT22!
+Tempo: 0.917 min | Temperatura de Bulbo Seco: 32.70 °C | Umidade Relativa: 78.10 %
+Tempo: 1.000 min | Temperatura de Bulbo Seco: 32.70 °C | Umidade Relativa: 78.40 %
+Tempo: 1.083 min | Temperatura de Bulbo Seco: 32.70 °C | Umidade Relativa: 78.60 %
+Erro na leitura do DHT22!
+Tempo: 1.250 min | Temperatura de Bulbo Seco: 32.70 °C | Umidade Relativa: 79.20 %
+Tempo: 1.333 min | Temperatura de Bulbo Seco: 32.70 °C | Umidade Relativa: 79.60 %
+Tempo: 1.417 min | Temperatura de Bulbo Seco: 32.70 °C | Umidade Relativa: 79.60 %
+Tempo: 1.500 min | Temperatura de Bulbo Seco: 32.70 °C | Umidade Relativa: 79.60 %
+Erro na leitura do DHT22!
+Tempo: 1.667 min | Temperatura de Bulbo Seco: 32.60 °C | Umidade Relativa: 79.40 %
+Tempo: 1.750 min | Temperatura de Bulbo Seco: 32.60 °C | Umidade Relativa: 79.10 %
+Tempo: 1.833 min | Temperatura de Bulbo Seco: 32.60 °C | Umidade Relativa: 78.90 %
+Tempo: 1.917 min | Temperatura de Bulbo Seco: 32.60 °C | Umidade Relativa: 79.00 %
+Erro na leitura do DHT22!
+Tempo: 2.083 min | Temperatura de Bulbo Seco: 32.60 °C | Umidade Relativa: 78.60 %
+Tempo: 2.167 min | Temperatura de Bulbo Seco: 32.60 °C | Umidade Relativa: 78.50 %
+Tempo: 2.250 min | Temperatura de Bulbo Seco: 32.60 °C | Umidade Relativa: 78.60 %
+Tempo: 2.333 min | Temperatura de Bulbo Seco: 32.60 °C | Umidade Relativa: 78.80 %
+Erro na leitura do DHT22!
+Tempo: 2.500 min | Temperatura de Bulbo Seco: 32.60 °C | Umidade Relativa: 78.80 %
+Tempo: 2.583 min | Temperatura de Bulbo Seco: 32.50 °C | Umidade Relativa: 79.10 %
+Tempo: 2.667 min | Temperatura de Bulbo Seco: 32.60 °C | Umidade Relativa: 79.10 %
+Tempo: 2.750 min | Temperatura de Bulbo Seco: 32.50 °C | Umidade Relativa: 79.20 %
+Tempo: 2.833 min | Temperatura de Bulbo Seco: 32.50 °C | Umidade Relativa: 79.30 %
+Tempo: 2.917 min | Temperatura de Bulbo Seco: 32.60 °C | Umidade Relativa: 79.70 %
+Tempo: 3.000 min | Temperatura de Bulbo Seco: 32.50 °C | Umidade Relativa: 79.70 %
+Tempo: 3.083 min | Temperatura de Bulbo Seco: 32.50 °C | Umidade Relativa: 79.90 %
+Erro na leitura do DHT22!
+Tempo: 3.250 min | Temperatura de Bulbo Seco: 32.60 °C | Umidade Relativa: 80.20 %
+Tempo: 3.333 min | Temperatura de Bulbo Seco: 32.50 °C | Umidade Relativa: 80.20 %
+Tempo: 3.417 min | Temperatura de Bulbo Seco: 32.50 °C | Umidade Relativa: 80.60 %
+Tempo: 3.500 min | Temperatura de Bulbo Seco: 32.60 °C | Umidade Relativa: 80.90 %
+Erro na leitura do DHT22!
+Tempo: 3.667 min | Temperatura de Bulbo Seco: 32.60 °C | Umidade Relativa: 81.30 %
+Erro na leitura do DHT22!
+Tempo: 3.833 min | Temperatura de Bulbo Seco: 32.50 °C | Umidade Relativa: 81.40 %
+Erro na leitura do DHT22!
+Tempo: 4.000 min | Temperatura de Bulbo Seco: 32.60 °C | Umidade Relativa: 81.20 %
+Tempo: 4.083 min | Temperatura de Bulbo Seco: 32.50 °C | Umidade Relativa: 81.20 %
+Tempo: 4.167 min | Temperatura de Bulbo Seco: 32.50 °C | Umidade Relativa: 81.10 %
+Tempo: 4.250 min | Temperatura de Bulbo Seco: 32.50 °C | Umidade Relativa: 80.90 %
+Tempo: 4.333 min | Temperatura de Bulbo Seco: 32.50 °C | Umidade Relativa: 81.00 %
+Tempo: 4.417 min | Temperatura de Bulbo Seco: 32.50 °C | Umidade Relativa: 80.90 %
+Erro na leitura do DHT22!
+Tempo: 4.583 min | Temperatura de Bulbo Seco: 32.60 °C | Umidade Relativa: 80.90 %
+Erro na leitura do DHT22!
+Tempo: 4.750 min | Temperatura de Bulbo Seco: 32.60 °C | Umidade Relativa: 81.60 %
+Tempo: 4.833 min | Temperatura de Bulbo Seco: 32.50 °C | Umidade Relativa: 81.80 %
+Tempo: 4.917 min | Temperatura de Bulbo Seco: 32.50 °C | Umidade Relativa: 81.80 %
+Tempo: 5.000 min | Temperatura de Bulbo Seco: 32.50 °C | Umidade Relativa: 81.80 %
+Tempo: 5.083 min | Temperatura de Bulbo Seco: 32.50 °C | Umidade Relativa: 81.50 %
+Erro na leitura do DHT22!
+Tempo: 5.250 min | Temperatura de Bulbo Seco: 32.50 °C | Umidade Relativa: 80.50 %
+Erro na leitura do DHT22!
+Tempo: 5.417 min | Temperatura de Bulbo Seco: 32.50 °C | Umidade Relativa: 80.00 %
+Tempo: 5.500 min | Temperatura de Bulbo Seco: 32.50 °C | Umidade Relativa: 79.80 %
+Tempo: 5.583 min | Temperatura de Bulbo Seco: 32.50 °C | Umidade Relativa: 79.80 %
+Tempo: 5.667 min | Temperatura de Bulbo Seco: 32.50 °C | Umidade Relativa: 80.10 %
+Erro na leitura do DHT22!
+Tempo: 5.833 min | Temperatura de Bulbo Seco: 32.50 °C | Umidade Relativa: 80.00 %
+Tempo: 5.917 min | Temperatura de Bulbo Seco: 32.50 °C | Umidade Relativa: 80.20 %
+Tempo: 6.000 min | Temperatura de Bulbo Seco: 32.50 °C | Umidade Relativa: 80.00 %
+Erro na leitura do DHT22!
+Tempo: 6.167 min | Temperatura de Bulbo Seco: 32.50 °C | Umidade Relativa: 80.10 %
+Erro na leitura do DHT22!
+Tempo: 6.333 min | Temperatura de Bulbo Seco: 32.50 °C | Umidade Relativa: 80.30 %
+Tempo: 6.417 min | Temperatura de Bulbo Seco: 32.50 °C | Umidade Relativa: 80.20 %
+Tempo: 6.500 min | Temperatura de Bulbo Seco: 32.50 °C | Umidade Relativa: 79.60 %
+Tempo: 6.583 min | Temperatura de Bulbo Seco: 32.50 °C | Umidade Relativa: 79.60 %
+Tempo: 6.667 min | Temperatura de Bulbo Seco: 32.50 °C | Umidade Relativa: 79.50 %
+Tempo: 6.750 min | Temperatura de Bulbo Seco: 32.50 °C | Umidade Relativa: 79.30 %
+Tempo: 6.833 min | Temperatura de Bulbo Seco: 32.50 °C | Umidade Relativa: 78.80 %
+Tempo: 6.917 min | Temperatura de Bulbo Seco: 32.50 °C | Umidade Relativa: 78.80 %
+Erro na leitura do DHT22!
+Tempo: 7.083 min | Temperatura de Bulbo Seco: 32.50 °C | Umidade Relativa: 78.50 %
+Tempo: 7.167 min | Temperatura de Bulbo Seco: 32.50 °C | Umidade Relativa: 78.50 %
+Tempo: 7.250 min | Temperatura de Bulbo Seco: 32.50 °C | Umidade Relativa: 78.50 %
+Tempo: 7.333 min | Temperatura de Bulbo Seco: 32.50 °C | Umidade Relativa: 77.90 %
+Erro na leitura do DHT22!
+Tempo: 7.500 min | Temperatura de Bulbo Seco: 32.50 °C | Umidade Relativa: 75.50 %
+Tempo: 7.583 min | Temperatura de Bulbo Seco: 32.40 °C | Umidade Relativa: 75.70 %

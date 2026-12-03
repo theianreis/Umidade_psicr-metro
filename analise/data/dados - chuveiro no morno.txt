@@ -1,0 +1,111 @@
+
+--- Terminal on COM4 | 9600 8-N-1
+--- Available filters and text transformations: debug, default, direct, hexlify, log2file, nocontrol, printable, send_on_enter, time
+--- More details at https://bit.ly/pio-monitor-filters
+--- Quit: Ctrl+C | Menu: Ctrl+T | Help: Ctrl+T followed by Ctrl+H
+C | Umidade Relativa: 89.20 %
+co: 33.00 °C | Umidade Relativa: 89.20 %
+Tempo: 7.333 min | Temperatura de Bulbo Seco: 33.00 °C | Umidade Relativa: 89.20 %
+co: 33.00 °C | Umidade Relativa: 89.20 %
+Tempo: 7.333 min | Temperatura de Bulbo Seco: 33.00 °C | Umidade Relativa: 89.20 %
+Iniciando ensaio experimental...
+Tempo: 0.000 min | Temperatura de Bulbo Seco: 33.00 °C | Umidade Relativa: 89.00 %
+ *  Terminal will be reused by tasks, press any key to close it. 
+
+ *  Executing task: C:\Users\ianre\.platformio\penv\Scripts\platformio.exe device monitor 
+
+--- Terminal on COM4 | 9600 8-N-1
+--- Available filters and text transformations: debug, default, direct, hexlify, log2file, nocontrol, printable, send_on_enter, time
+--- More details at https://bit.ly/pio-monitor-filters
+--- Quit: Ctrl+C | Menu: Ctrl+T | Help: Ctrl+T followed by Ctrl+H
+o: 32.90 °C | Umidade Relativa: 82.10 %
+Tempo: 1.333 min | Temperatura de Bulbo Seco: 32.90 °C | Umidade Relativa: 82.50 %
+co: 32.90 °C | Umidade Relativa: 82.10 %
+Tempo: 1.333 min | Temperatura de Bulbo Seco: 32.90 °C | Umidade Relativa: 82.50 %
+Iniciando ensaio experimental...
+Tempo: 0.000 min | Temperatura de Bulbo Seco: 32.90 °C | Umidade Relativa: 83.30 %
+Tempo: 0.083 min | Temperatura de Bulbo Seco: 32.80 °C | Umidade Relativa: 84.10 %
+Tempo: 0.167 min | Temperatura de Bulbo Seco: 32.90 °C | Umidade Relativa: 84.70 %
+Tempo: 0.250 min | Temperatura de Bulbo Seco: 32.90 °C | Umidade Relativa: 85.00 %
+Tempo: 0.333 min | Temperatura de Bulbo Seco: 32.80 °C | Umidade Relativa: 85.50 %
+Tempo: 0.417 min | Temperatura de Bulbo Seco: 32.90 °C | Umidade Relativa: 85.40 %
+Tempo: 0.500 min | Temperatura de Bulbo Seco: 32.90 °C | Umidade Relativa: 85.60 %
+Tempo: 0.583 min | Temperatura de Bulbo Seco: 32.90 °C | Umidade Relativa: 85.80 %
+Tempo: 0.667 min | Temperatura de Bulbo Seco: 32.90 °C | Umidade Relativa: 86.10 %
+Tempo: 0.750 min | Temperatura de Bulbo Seco: 32.90 °C | Umidade Relativa: 86.20 %
+Tempo: 0.833 min | Temperatura de Bulbo Seco: 32.90 °C | Umidade Relativa: 86.80 %
+Tempo: 0.917 min | Temperatura de Bulbo Seco: 32.90 °C | Umidade Relativa: 87.10 %
+Tempo: 1.000 min | Temperatura de Bulbo Seco: 32.90 °C | Umidade Relativa: 87.70 %
+Tempo: 1.083 min | Temperatura de Bulbo Seco: 33.00 °C | Umidade Relativa: 87.80 %
+Tempo: 1.167 min | Temperatura de Bulbo Seco: 33.00 °C | Umidade Relativa: 88.30 %
+Tempo: 1.250 min | Temperatura de Bulbo Seco: 33.00 °C | Umidade Relativa: 88.40 %
+Tempo: 1.333 min | Temperatura de Bulbo Seco: 33.00 °C | Umidade Relativa: 88.50 %
+Tempo: 1.417 min | Temperatura de Bulbo Seco: 33.00 °C | Umidade Relativa: 88.70 %
+Tempo: 1.500 min | Temperatura de Bulbo Seco: 33.10 °C | Umidade Relativa: 89.00 %
+Tempo: 1.583 min | Temperatura de Bulbo Seco: 33.10 °C | Umidade Relativa: 89.30 %
+Tempo: 1.667 min | Temperatura de Bulbo Seco: 33.10 °C | Umidade Relativa: 89.60 %
+Tempo: 1.750 min | Temperatura de Bulbo Seco: 33.10 °C | Umidade Relativa: 89.70 %
+Tempo: 1.833 min | Temperatura de Bulbo Seco: 33.10 °C | Umidade Relativa: 90.30 %
+Tempo: 1.917 min | Temperatura de Bulbo Seco: 33.10 °C | Umidade Relativa: 90.80 %
+Tempo: 2.000 min | Temperatura de Bulbo Seco: 33.10 °C | Umidade Relativa: 91.10 %
+Tempo: 2.083 min | Temperatura de Bulbo Seco: 33.10 °C | Umidade Relativa: 91.10 %
+Tempo: 2.167 min | Temperatura de Bulbo Seco: 33.20 °C | Umidade Relativa: 91.20 %
+Tempo: 2.250 min | Temperatura de Bulbo Seco: 33.20 °C | Umidade Relativa: 91.30 %
+Tempo: 2.333 min | Temperatura de Bulbo Seco: 33.20 °C | Umidade Relativa: 91.60 %
+Tempo: 2.417 min | Temperatura de Bulbo Seco: 33.20 °C | Umidade Relativa: 91.50 %
+Tempo: 2.500 min | Temperatura de Bulbo Seco: 33.20 °C | Umidade Relativa: 91.80 %
+Tempo: 2.583 min | Temperatura de Bulbo Seco: 33.20 °C | Umidade Relativa: 91.80 %
+Tempo: 2.667 min | Temperatura de Bulbo Seco: 33.30 °C | Umidade Relativa: 92.10 %
+Tempo: 2.750 min | Temperatura de Bulbo Seco: 33.20 °C | Umidade Relativa: 92.40 %
+Tempo: 2.833 min | Temperatura de Bulbo Seco: 33.30 °C | Umidade Relativa: 92.80 %
+Tempo: 2.917 min | Temperatura de Bulbo Seco: 33.30 °C | Umidade Relativa: 92.80 %
+Tempo: 3.000 min | Temperatura de Bulbo Seco: 33.30 °C | Umidade Relativa: 92.80 %
+Tempo: 3.083 min | Temperatura de Bulbo Seco: 33.30 °C | Umidade Relativa: 93.10 %
+Tempo: 3.167 min | Temperatura de Bulbo Seco: 33.30 °C | Umidade Relativa: 93.10 %
+Tempo: 3.250 min | Temperatura de Bulbo Seco: 33.30 °C | Umidade Relativa: 93.20 %
+Tempo: 3.333 min | Temperatura de Bulbo Seco: 33.30 °C | Umidade Relativa: 93.40 %
+Tempo: 3.417 min | Temperatura de Bulbo Seco: 33.30 °C | Umidade Relativa: 93.50 %
+Tempo: 3.500 min | Temperatura de Bulbo Seco: 33.30 °C | Umidade Relativa: 93.00 %
+Tempo: 3.583 min | Temperatura de Bulbo Seco: 33.30 °C | Umidade Relativa: 93.00 %
+Tempo: 3.667 min | Temperatura de Bulbo Seco: 33.30 °C | Umidade Relativa: 93.00 %
+Tempo: 3.750 min | Temperatura de Bulbo Seco: 33.30 °C | Umidade Relativa: 93.20 %
+Tempo: 3.833 min | Temperatura de Bulbo Seco: 33.30 °C | Umidade Relativa: 93.30 %
+Tempo: 3.917 min | Temperatura de Bulbo Seco: 33.30 °C | Umidade Relativa: 93.30 %
+Tempo: 4.000 min | Temperatura de Bulbo Seco: 33.30 °C | Umidade Relativa: 93.50 %
+Tempo: 4.083 min | Temperatura de Bulbo Seco: 33.30 °C | Umidade Relativa: 93.20 %
+Tempo: 4.167 min | Temperatura de Bulbo Seco: 33.30 °C | Umidade Relativa: 93.60 %
+Tempo: 4.250 min | Temperatura de Bulbo Seco: 33.30 °C | Umidade Relativa: 93.60 %
+Tempo: 4.333 min | Temperatura de Bulbo Seco: 33.30 °C | Umidade Relativa: 94.10 %
+Tempo: 4.417 min | Temperatura de Bulbo Seco: 33.30 °C | Umidade Relativa: 94.10 %
+Tempo: 4.500 min | Temperatura de Bulbo Seco: 33.40 °C | Umidade Relativa: 94.10 %
+Tempo: 4.583 min | Temperatura de Bulbo Seco: 33.30 °C | Umidade Relativa: 94.10 %
+Tempo: 4.667 min | Temperatura de Bulbo Seco: 33.40 °C | Umidade Relativa: 94.20 %
+Tempo: 4.750 min | Temperatura de Bulbo Seco: 33.40 °C | Umidade Relativa: 94.10 %
+Tempo: 4.833 min | Temperatura de Bulbo Seco: 33.40 °C | Umidade Relativa: 93.90 %
+Tempo: 4.917 min | Temperatura de Bulbo Seco: 33.40 °C | Umidade Relativa: 94.20 %
+Tempo: 5.000 min | Temperatura de Bulbo Seco: 33.40 °C | Umidade Relativa: 94.50 %
+Tempo: 5.083 min | Temperatura de Bulbo Seco: 33.40 °C | Umidade Relativa: 94.30 %
+Tempo: 5.167 min | Temperatura de Bulbo Seco: 33.40 °C | Umidade Relativa: 94.30 %
+Tempo: 5.250 min | Temperatura de Bulbo Seco: 33.40 °C | Umidade Relativa: 94.30 %
+Tempo: 5.333 min | Temperatura de Bulbo Seco: 33.40 °C | Umidade Relativa: 94.50 %
+Tempo: 5.417 min | Temperatura de Bulbo Seco: 33.40 °C | Umidade Relativa: 94.80 %
+Tempo: 5.500 min | Temperatura de Bulbo Seco: 33.50 °C | Umidade Relativa: 95.10 %
+Tempo: 5.583 min | Temperatura de Bulbo Seco: 33.40 °C | Umidade Relativa: 95.20 %
+Tempo: 5.667 min | Temperatura de Bulbo Seco: 33.50 °C | Umidade Relativa: 94.90 %
+Tempo: 5.750 min | Temperatura de Bulbo Seco: 33.40 °C | Umidade Relativa: 95.00 %
+Tempo: 5.833 min | Temperatura de Bulbo Seco: 33.50 °C | Umidade Relativa: 95.00 %
+Tempo: 5.917 min | Temperatura de Bulbo Seco: 33.50 °C | Umidade Relativa: 94.90 %
+Tempo: 6.000 min | Temperatura de Bulbo Seco: 33.50 °C | Umidade Relativa: 95.10 %
+Tempo: 6.083 min | Temperatura de Bulbo Seco: 33.50 °C | Umidade Relativa: 95.40 %
+Tempo: 6.167 min | Temperatura de Bulbo Seco: 33.50 °C | Umidade Relativa: 95.00 %
+Tempo: 6.250 min | Temperatura de Bulbo Seco: 33.50 °C | Umidade Relativa: 94.70 %
+Tempo: 6.333 min | Temperatura de Bulbo Seco: 33.50 °C | Umidade Relativa: 94.70 %
+Tempo: 6.417 min | Temperatura de Bulbo Seco: 33.50 °C | Umidade Relativa: 94.90 %
+Tempo: 6.500 min | Temperatura de Bulbo Seco: 33.50 °C | Umidade Relativa: 94.90 %
+Tempo: 6.583 min | Temperatura de Bulbo Seco: 33.50 °C | Umidade Relativa: 95.10 %
+Tempo: 6.667 min | Temperatura de Bulbo Seco: 33.60 °C | Umidade Relativa: 95.10 %
+Tempo: 6.750 min | Temperatura de Bulbo Seco: 33.60 °C | Umidade Relativa: 95.30 %
+Tempo: 6.833 min | Temperatura de Bulbo Seco: 33.60 °C | Umidade Relativa: 95.40 %
+Tempo: 6.917 min | Temperatura de Bulbo Seco: 33.50 °C | Umidade Relativa: 95.50 %
+Tempo: 7.000 min | Temperatura de Bulbo Seco: 33.60 °C | Umidade Relativa: 95.50 %
+ *  Terminal will be reused by tasks, press any key to close it. 
