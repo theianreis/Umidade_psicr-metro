@@ -1,5 +1,127 @@
-.pio
-.vscode/.browse.c_cpp.db*
-.vscode/c_cpp_properties.json
-.vscode/launch.json
-.vscode/ipch
+
+# ==================================================
+# Arduino / PlatformIO
+# ==================================================
+
+.pio/
+.piolibdeps/
+.pioenvs/
+build/
+*.hex
+*.elf
+*.bin
+*.o
+*.obj
+*.map
+*.eep
+*.a
+
+# ==================================================
+# Python
+# ==================================================
+
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# ==================================================
+# Ambientes virtuais
+# ==================================================
+
+.venv/
+venv/
+env/
+ENV/
+
+# ==================================================
+# Jupyter Notebook
+# ==================================================
+
+.ipynb_checkpoints/
+.profile_default/
+.ipython/
+
+# ==================================================
+# VS Code
+# ==================================================
+
+.vscode/*
+!.vscode/extensions.json
+
+# ==================================================
+# Variáveis de ambiente e credenciais
+# ==================================================
+
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+secrets.json
+
+# ==================================================
+# Arquivos temporários e logs
+# ==================================================
+
+*.log
+*.tmp
+*.temp
+*.bak
+*.swp
+*~
+
+# ==================================================
+# Sistemas operacionais
+# ==================================================
+
+# Windows
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Linux
+.directory
+.Trash-*/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# ==================================================
+# Documentos temporários
+# ==================================================
+
+~$*.docx
+~$*.xlsx
+~$*.pptx
+
+# ==================================================
+# LaTeX
+# ==================================================
+
+*.aux
+*.out
+*.toc
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.bbl
+*.blg
+
+# ==================================================
+# Dados temporários do experimento
+# ==================================================
+
+analise/data/temp/
+analise/data/trash/
+analise/results/temp/
